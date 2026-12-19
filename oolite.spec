@@ -3,7 +3,7 @@
 
 Name:		oolite
 Version:	1.90
-Release:	3
+Release:	4
 Summary:	A user-modifiable three-dimensional space trading and combat game
 Group:		Games/Other
 License:	GPLv2
